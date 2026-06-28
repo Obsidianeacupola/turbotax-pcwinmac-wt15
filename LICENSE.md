@@ -1,4 +1,4 @@
-# 
+# Avanzado TurboTax extensiones para Mac OS | Ligero TurboTax extensiones para PC Windows. Con exportación de datos y gestión de inventario — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
